@@ -6,15 +6,15 @@ The "Limited Commitment" inequality addresses situations where individuals or en
 
 The "Limited Commitment" inequality is generally expressed as:
 
-\$[ u(y - \tau(y)) \geq \beta \mathbb{E} \left[ V(w') \right] \$]
+$`\ u(y - \tau(y)) \geq \beta \mathbb{E} \left[ V(w') \right] `$
 
 #### Explanation:
 
-- $`\ u(y - \tau(y)) `$: This term represents the utility or satisfaction derived from the current income \$( y \$) after making a decision \$( \tau(y) \$). It’s how much value or benefit you get today from your income after taking an action.
+- $`\ u(y - \tau(y)) `$: This term represents the utility or satisfaction derived from the current income $`\ y `$ after making a decision \$( \tau(y) \$). It’s how much value or benefit you get today from your income after taking an action.
 
 - $`\ \beta `$: This is the discount factor, which reflects how future benefits are valued compared to present benefits. A discount factor less than 1 means that future utility is valued less than current utility.
 
-- $`\ \mathbb{E} \left[ V(w') \right]\ `$: This is the expected value of the future value function \$( V(w') \$), which represents the best possible utility that could be achieved in the future, given the new state \$( w' \$). The state \$( w' \$) is the situation you end up in after today’s decisions.
+- $`\ \mathbb{E} \left[ V(w') \right]\ `$: This is the expected value of the future value function \$( V(w') \$), which represents the best possible utility that could be achieved in the future, given the new state $`\ w' `$. The state $`\ w' `$ is the situation you end up in after today’s decisions.
 
 ### Interpretation:
 
@@ -22,7 +22,7 @@ This inequality compares the utility you get from acting on your current income 
 
 In simpler terms:
 
-- The inequality is saying that the immediate benefit from today’s decision $`\ u(y - \tau(y)) `$ should be at least as great as the expected benefit you would get from sticking to a long-term commitment or strategy $`\ beta \mathbb{E} \left[ V(w') \right] `$.
+- The inequality is saying that the immediate benefit from today’s decision $`\ u(y - \tau(y)) `$ should be at least as great as the expected benefit you would get from sticking to a long-term commitment or strategy $`\ \beta \mathbb{E} \left[ V(w') \right] `$.
 
 - If this condition is met, it means that the individual or entity will find it worthwhile to follow through with their decision rather than abandoning it for a potentially better future opportunity.
 
