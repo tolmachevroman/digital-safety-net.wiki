@@ -1,5 +1,3 @@
-Welcome to the digital-safety-net wiki!
-
 The "Limited Commitment" inequality addresses situations where individuals or entities cannot fully commit to long-term agreements or decisions. This is important in economic and financial models because real-world agents (like people, companies, or governments) often face challenges in sticking to their promises or plans over time.
 
 ### The Inequality:
