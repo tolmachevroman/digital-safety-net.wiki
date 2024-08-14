@@ -21,7 +21,7 @@ This inequality suggests that, given the decision rule $`\ \tau(y) `$, the expec
 
 In simpler terms:
 
-- The inequality is ensuring that the strategy or decision rule \( \tau(y) \) you are using leads to at least as good an outcome as any other possible hidden income scenario. 
+- The inequality is ensuring that the strategy or decision rule $`\ \tau(y) `$ you are using leads to at least as good an outcome as any other possible hidden income scenario. 
 - It’s a way to ensure that, even if there’s some income that’s not directly observable, the decisions made still lead to a favorable outcome.
 
 ### Why It Matters:
@@ -30,7 +30,7 @@ In practical terms, this inequality is important in situations where some variab
 
 ### Example:
 
-Imagine you’re a teacher giving out rewards based on students’ hidden efforts (income) that you can’t directly see. You want to make sure the way you decide who gets rewards (your decision rule \( \tau(y) \)) still leads to the best outcomes on average, even though you don’t know exactly how hard each student worked (hidden income).
+Imagine you’re a teacher giving out rewards based on students’ hidden efforts (income) that you can’t directly see. You want to make sure the way you decide who gets rewards (your decision rule $`\ \tau(y) `$ still leads to the best outcomes on average, even though you don’t know exactly how hard each student worked (hidden income).
 
 The inequality ensures that, even without perfect information, the rewards system still encourages good behavior (effort) among students. The rewards based on observable outcomes should be at least as good as what would happen if you somehow knew each student’s exact effort level.
 
