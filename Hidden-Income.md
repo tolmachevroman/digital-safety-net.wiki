@@ -1,4 +1,4 @@
-The "Hidden Income" inequality in the context of the document addresses the issue of unobservable or hidden income, which can lead to challenges in decision-making and strategy formulation. This inequality represents the constraints that arise when some factors, like income, are not directly observable by the decision-maker or principal.
+The "Hidden Income" inequality addresses the issue of unobservable or hidden income, which can lead to challenges in decision-making and strategy formulation. This inequality represents the constraints that arise when some factors, like income, are not directly observable by the decision-maker or principal.
 
 ### The Inequality:
 
