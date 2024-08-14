@@ -8,9 +8,6 @@ The "Limited Commitment" inequality is generally expressed as:
 
 \$[ u(y - \tau(y)) \geq \beta \mathbb{E} \left[ V(w') \right] \$]
 
-
-$`\ \beta `$
-
 #### Explanation:
 
 - $`\ u(y - \tau(y)) `$: This term represents the utility or satisfaction derived from the current income \$( y \$) after making a decision \$( \tau(y) \$). It’s how much value or benefit you get today from your income after taking an action.
